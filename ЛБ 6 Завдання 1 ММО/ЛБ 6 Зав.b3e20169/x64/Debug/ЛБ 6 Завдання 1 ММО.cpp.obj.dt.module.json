@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ЛБ 6 Зав.b3e20169\\x64\\Debug\\ЛБ 6 Завдання 1 ММО.obj",
+            "outputs": [
+                "ЛБ 6 Зав.b3e20169\\x64\\Debug\\ЛБ 6 Завдання 1 ММО.cpp.obj.dt.module.json",
+                "ЛБ 6 Зав.b3e20169\\x64\\Debug\\ЛБ 6 Завдання 1 ММО.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
